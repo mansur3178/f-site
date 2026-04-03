@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="style.css"
+</head>
+<body>
+	<h1 class = 'one'>Заголовок</h1>
+	<h1 class = 'two'>Заголовок 2</h1>
+	<p class = 'one'> Стиль</p>
+	<p class = 'two'> Стиль 2</p>
+	<a href='https://www.sublimetext.com/download_thanks?target=win-x64'>Скачать вирус</a>
+</body>
+</html>
+	
+
